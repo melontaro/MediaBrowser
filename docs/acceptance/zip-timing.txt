@@ -1,0 +1,5 @@
+ZIP 1 window 2530 ms, cache available 2555 ms
+ZIP 2 window 890 ms, cache available 895 ms
+ZIP 3 window 882 ms, cache available 885 ms
+ZIP 4 window 647 ms, cache available 650 ms
+ZIP 5 window 630 ms, cache available 632 ms

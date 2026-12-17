@@ -1,0 +1,81 @@
+    Finished `release` profile [optimized] target(s) in 13.49s
+
+running 13 tests
+Testing target/spine38/examples/spineboy/export\spineboy-pro.json
+test spine::detect ... ok
+test library::tests::storage ... ok
+test media::texture_layouts ... ok
+alac.m4a: Ok(())
+cover.mp3: Ok(())
+dxgi-71.dds: Ok(())
+dxgi-74.dds: Ok(())
+dxgi-77.dds: Ok(())
+dxgi-80.dds: Ok(())
+dxgi-83.dds: Ok(())
+dxgi-95.dds: Ok(())
+dxgi-98.dds: Ok(())
+Testing target/spine38/examples/spineboy/export\spineboy-pro.skel
+Testing target/spine40/examples/spineboy/export\spineboy-pro.json
+Testing target/spine40/examples/spineboy/export\spineboy-pro.skel
+test media::cache_eviction_and_bad_input ... ok
+Testing target/spine41/examples/spineboy/export\spineboy-pro.json
+test spine::constraints_and_sequence ... ok
+Testing target/spine41/examples/spineboy/export\spineboy-pro.skel
+Testing target/spine42/examples/spineboy/export\spineboy-pro.json
+Testing target/spine42/examples/spineboy/export\spineboy-pro.skel
+test app::smart_filters_and_disk_browse ... ok
+test library::lifecycle ... ok
+test spine::runtime_matrix ... ok
+kodim01.ktx2: Ok(())
+kodim23.ktx2: Ok(())
+motion.apng: Ok(())
+motion.gif: Ok(())
+motion.webp: Ok(())
+100k in-memory SQLite read: 72.8317ms
+pattern.avif: Ok(())
+pattern.bmp: Ok(())
+pattern.cur: Ok(())
+pattern.gif: Ok(())
+pattern.ico: Ok(())
+pattern.jpg: Ok(())
+pattern.png: Ok(())
+pattern.psd: Ok(())
+pattern.tga: Ok(())
+pattern.tiff: Ok(())
+pattern.webp: Ok(())
+sample.svg: Ok(())
+tex-32856.ktx: Ok(())
+tex-37492.ktx: Ok(())
+tex-37494.ktx: Ok(())
+tex-37496.ktx: Ok(())
+tex-37808.ktx: Ok(())
+tone.aac: Ok(())
+tone.aiff: Ok(())
+tone.flac: Ok(())
+tone.m4a: Ok(())
+tone.mp3: Ok(())
+tone.ogg: Ok(())
+muted playback, pause, volume, seek and stop alac.m4a
+muted playback, pause, volume, seek and stop tone.aac
+tone.opus: Ok(())
+tone.wav: Ok(())
+tone.wma: Ok(())
+test media::codecs ... ok
+muted playback, pause, volume, seek and stop tone.aiff
+muted playback, pause, volume, seek and stop tone.flac
+muted playback, pause, volume, seek and stop tone.m4a
+100 mixed filter evaluations p95: 30.355ms
+test library::bench_library ... ok
+muted playback, pause, volume, seek and stop tone.mp3
+muted playback, pause, volume, seek and stop tone.ogg
+test watch::windows_events ... ok
+muted playback, pause, volume, seek and stop tone.opus
+muted playback, pause, volume, seek and stop tone.wav
+muted playback, pause, volume, seek and stop tone.wma
+Z: offline, restored, remapped to Y:
+Dropping OutputStream, audio playing through this stream will stop
+test media::playback_controls ... ok
+test library::portable_repair ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.98s
+

@@ -1,0 +1,13 @@
+READY 0 0
+SCAN 2.537s rows 10000 indexed hashes 10000
+DONE scan
+READY 0 0
+SCAN 24.321s rows 100000 indexed hashes 100000
+DONE scan
+READY 100000 100000
+DONE startup
+671 ms
+632 ms
+624 ms
+625 ms
+627 ms

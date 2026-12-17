@@ -1,0 +1,3 @@
+READY 10000 10000
+RESTORED 20 entries
+DONE verify

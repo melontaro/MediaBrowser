@@ -1,0 +1,39 @@
+[package]
+name="mediabrowser"
+version="1.0.0-rc.1"
+edition="2021"
+license="MIT"
+
+[features]
+acceptance=[]
+[dependencies]
+eframe={ version = "0.31.1", default-features = false, features = ["default_fonts", "persistence", "wgpu"] }
+image={version="0.25",default-features=false,features=["png","jpeg","ico","gif","webp","tiff","tga","bmp","dds"]}
+rusqlite={version="0.34",features=["bundled"]}
+walkdir="2"
+blake3="1"
+bytemuck="1"
+libloading="0.8"
+serde_json="1"
+rodio="0.21.1"
+symphonia={version="0.5",features=["aiff","alac"]}
+ogg="0.8"
+opus-decoder="0.1.1"
+resvg="0.45"
+psd="0.3"
+lru="0.13"
+anyhow="1"
+dds = "0.2"
+texture2ddecoder = "0.1"
+ktx2 = "0.4"
+lofty = "0.22"
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+notify = "8.2.0"
+windows-sys = { version = "0.59", features = ["Win32_Storage_FileSystem", "Win32_Foundation", "Win32_System_ProcessStatus", "Win32_System_Threading"] }
+[profile.dev]
+debug=0
+[profile.release]
+opt-level=2
+[build-dependencies]
+cc="1"

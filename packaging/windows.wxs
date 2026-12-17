@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+ <Product Id="*" Name="MediaBrowser" Language="1033" Version="$(var.MsiVersion)" Manufacturer="MediaBrowser contributors" UpgradeCode="092BE069-B6A5-4D45-9657-56F3339BCDEF">
+  <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited" Platform="x64"/>
+  <MajorUpgrade DowngradeErrorMessage="A newer MediaBrowser version is already installed."/>
+  <MediaTemplate EmbedCab="yes"/>
+  <Directory Id="TARGETDIR" Name="SourceDir">
+   <Directory Id="LocalAppDataFolder">
+    <Directory Id="APP" Name="MediaBrowserApp">
+     <Component Id="Main" Guid="22047C60-0F1B-4B5A-AC9C-C9C55AA8D755" Win64="yes">
+      <File Id="MediaExe" Source="$(var.Bin)\mediabrowser.exe"/>
+      <Shortcut Id="Menu" Directory="ProgramMenuFolder" Name="MediaBrowser" WorkingDirectory="APP" Target="[#MediaExe]"/>
+      <RegistryValue Root="HKCU" Key="Software\MediaBrowser\Installer" Name="Main" Type="integer" Value="1" KeyPath="yes"/>
+      <RemoveFolder Id="APP" On="uninstall"/>
+      <File Source="$(var.Bin)\LICENSE"/>
+      <File Source="$(var.Bin)\README.md"/>
+      <File Source="$(var.Bin)\THIRD-PARTY.txt"/>
+     </Component>
+     <Directory Id="PLUGINS" Name="plugins">
+      <Component Id="Basis" Guid="139318F2-2F29-4AE0-8B2C-6FEE76F42BE6" Win64="yes">
+       <File Source="$(var.Bin)\plugins\basis.dll"/>
+       <RemoveFolder Id="PLUGINS" On="uninstall"/>
+       <RegistryValue Root="HKCU" Key="Software\MediaBrowser\Installer" Name="Basis" Type="integer" Value="1" KeyPath="yes"/>
+       <File Source="$(var.Bin)\plugins\LICENSE-basis.txt"/>
+       <File Source="$(var.Bin)\plugins\LICENSE-zstd.txt"/>
+      </Component>
+      <?foreach v in 38;40;41;42 ?>
+      <Component Id="Spine$(var.v)" Guid="061EA86F-2901-41CF-B7F9-A89526750E$(var.v)" Win64="yes">
+       <File Source="$(var.Bin)\plugins\spine$(var.v).dll"/>
+       <RegistryValue Root="HKCU" Key="Software\MediaBrowser\Installer" Name="Spine$(var.v)" Type="integer" Value="1" KeyPath="yes"/>
+       <File Source="$(var.Bin)\plugins\LICENSE-spine$(var.v).txt"/>
+      </Component>
+      <?endforeach?>
+     </Directory>
+    </Directory>
+   </Directory>
+   <Directory Id="ProgramMenuFolder"/>
+  </Directory>
+  <Feature Id="Complete" Level="1">
+   <ComponentRef Id="Main"/><ComponentRef Id="Basis"/>
+   <?foreach v in 38;40;41;42 ?>
+   <ComponentRef Id="Spine$(var.v)"/>
+   <?endforeach?>
+  </Feature>
+ </Product>
+</Wix>

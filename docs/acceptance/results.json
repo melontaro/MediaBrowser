@@ -1,0 +1,23 @@
+{
+  "StartupMs": [
+    671,
+    632,
+    624,
+    625,
+    627
+  ],
+  "FiltersP95Ms": 40.746,
+  "FiltersMaxMs": 48.514,
+  "Under300ms": 100,
+  "SoakSeconds": 1800.03,
+  "AudioPositionSeconds": 1801.405,
+  "LastSample": "1796.5 frames 52047 windows 2 audio 1797.845 audio_stalls 0 max_gap_ms 90.5 gaps_gt500 0 cycles 358 error \"\"",
+  "Samples": 179,
+  "PeakWorkingSetMiB": 328.52,
+  "PeakPrivateMiB": 342.59,
+  "PeakDedicatedMiB": 74.73,
+  "PeakSharedMiB": 164.19,
+  "CacheFiles": 5320,
+  "CacheBytes": 38401280.0,
+  "Restored": "RESTORED 20 entries"
+}

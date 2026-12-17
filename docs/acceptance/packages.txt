@@ -1,0 +1,24 @@
+windows.wxs
+baseline exit 0
+Window 15568 ready 1633 ms
+upgrade exit 0
+All 15 installed files matched ZIP
+Window 18928 ready 2892 ms
+Database schema, integrity, tags, categories and source verified
+remove-upgrade exit 0
+Database schema, integrity, tags, categories and source verified
+fresh exit 0
+All 15 installed files matched ZIP
+Window 9596 ready 2307 ms
+Database schema, integrity, tags, categories and source verified
+remove-fresh exit 0
+Database schema, integrity, tags, categories and source verified
+Window 20944 ready 1981 ms
+Window 12920 ready 389 ms
+Database schema, integrity, tags, categories and source verified
+Window 7060 ready 1958 ms
+Database schema, integrity, tags, categories and source verified
+Window 10668 ready 1977 ms
+Window 20808 ready 436 ms
+Database schema, integrity, tags, categories and source verified
+PASS portable, copy, plugin-free
